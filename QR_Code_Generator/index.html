@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dynamic QR Code Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>Dynamic QR Code Generator</h2>
+  <a href="about.html">About</a>
+</header>
+
+<main class="container">
+  <!-- Left Form -->
+  <div class="card form-card">
+    <label>Enter your Name</label>
+    <input type="text" id="name" placeholder="Your Name">
+
+    <label>UPI ID</label>
+    <input type="text" id="upi" placeholder="example@upi">
+
+    <label>Transaction Amount</label>
+    <input type="number" id="amount" placeholder="Amount">
+
+    <button onclick="generateQR()">Generate QR</button>
+  </div>
+
+  <!-- Right QR Preview -->
+  <div class="card qr-card">
+    <h2 id="displayName">Your Name</h2>
+    <img id="qrImage" src="" alt="QR Code">
+    <p id="upiText"></p>
+    <p id="amountText"></p>
+    <p class="note">Scan and pay with any UPI app</p>
+
+    <div class="apps">
+      <span>GPay</span>
+      <span>PhonePe</span>
+      <span>Paytm</span>
+      <span>Amazon Pay</span>
+    </div>
+  </div>
+</main>
+
+<footer>
+  © Dynamic QR Code Generator
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
